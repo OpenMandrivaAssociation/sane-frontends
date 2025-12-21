@@ -16,6 +16,11 @@ Source3:	sane-frontends48.png
 Patch0:		sane-frontends-1.0.14-segfault.patch
 License: 	GPLv2+
 Group:		Graphics
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(gimp-2.0)
 Buildrequires:	jpeg-devel 
 Buildrequires:	pkgconfig(sane-backends)
