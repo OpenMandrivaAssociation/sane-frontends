@@ -8,7 +8,7 @@ Name:           sane-frontends
 Version:        1.0.14
 Release:        27
 Summary: 	Graphical frontend to SANE
-URL:       	https://sane-project.org/
+URL:       	http://www.sane-project.org
 Source:    	ftp://ftp.sane-project.org/pub/sane/sane-frontends-%{version}/%{name}-%{version}%{beta}.tar.bz2
 Source1:	sane-frontends16.png
 Source2:	sane-frontends32.png
